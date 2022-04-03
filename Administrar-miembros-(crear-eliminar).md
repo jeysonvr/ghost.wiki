@@ -1,4 +1,4 @@
-Esta funcionalidad permite administrar los miembros del proyecto. Aquí se podrán listar, filtrar, crear, y modificar/eliminar miembros existentes. Se puede llegar a través del menú lateral izquiero en la opción **Miembros**.<br><br>
+Esta funcionalidad permite administrar los miembros del proyecto. Aquí se podrán listar, filtrar, crear, y modificar/eliminar miembros existentes. Se puede llegar a través del menú lateral izquiero en la opción **Members**.<br><br>
 
 Se encuentra en [http://localhost:2368/ghost/#/members](http://localhost:2368/ghost/#/members) <br>
 
