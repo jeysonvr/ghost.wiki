@@ -8,6 +8,8 @@ __________
 - [Post: Guardar borrador](https://github.com/jeysonvr/ghost/wiki/Post:-Guardar-borrador)
 - [Post: Publicar](https://github.com/jeysonvr/ghost/wiki/Post:-Publicar)
 - [Página: Crear](https://github.com/jeysonvr/ghost/wiki/Página:-Crear)
+- [Página: Guardar borrador](https://github.com/jeysonvr/ghost/wiki/Post:-Guardar-borrador)
+- [Página: Publicar](https://github.com/jeysonvr/ghost/wiki/Post:-Publicar)
 - [Configurar menú de navegación](https://github.com/jeysonvr/ghost/wiki/Configurar-menú-de-navegación)
 - [Administrar miembros (crear/eliminar)](https://github.com/jeysonvr/ghost/wiki/Administrar-miembros-(crear-eliminar))
 - [Filtrar: páginas, posts, usuarios](https://github.com/jeysonvr/ghost/wiki/Filtrar:-páginas,-posts,-usuarios)
