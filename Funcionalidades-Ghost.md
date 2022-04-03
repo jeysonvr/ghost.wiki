@@ -6,7 +6,7 @@ __________
 - [Sign in](https://github.com/jeysonvr/ghost/wiki/Sign-in)
 - [Post: Crear](https://github.com/jeysonvr/ghost/wiki/Post:-Crear)
 - [Post: Guardar borrador](https://github.com/jeysonvr/ghost/wiki/Post:-Guardar-borrador)
-- [Post: Programar](https://github.com/jeysonvr/ghost/wiki/Post:-Programar)
+- [Post: Publicar](https://github.com/jeysonvr/ghost/wiki/Post:-Publicar)
 - [Página: Crear](https://github.com/jeysonvr/ghost/wiki/Página:-Crear)
 - [Configurar menú de navegación](https://github.com/jeysonvr/ghost/wiki/Configurar-menú-de-navegación)
 - [Administrar miembros (crear/eliminar)](https://github.com/jeysonvr/ghost/wiki/Administrar-miembros-(crear-eliminar))
