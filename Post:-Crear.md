@@ -6,4 +6,5 @@ Se encuentra en [http://localhost:2368/ghost/#/editor/post](http://localhost:236
 ___
 Escenarios de prueba:
 - [Crear post](https://drive.google.com/file/d/1-Cbm8sBQ0iWhh6Cpcy_Quqs7b--R_TZh/view?usp=sharing)
-- [Crear post con sin nombre](https://drive.google.com/file/d/1QaOb_7a1WPj8J9XNwDDZrP2b7SfV0vbs/view?usp=sharing)
+- [Crear post sin nombre](https://drive.google.com/file/d/1QaOb_7a1WPj8J9XNwDDZrP2b7SfV0vbs/view?usp=sharing)
+- [Crear post con botón](https://drive.google.com/file/d/1VlPowWgjPlnTV1NU5_NuGJ4BR5QQsGlx/view?usp=sharing)
