@@ -15,7 +15,6 @@ Escenarios de prueba:
 - [Cambiar configuración: post](https://drive.google.com/file/d/1up4ATxIBAKhw-S-TWoMm1dJ2Tr3RAQdT/view?usp=sharing)
 - [Cambiar configuración: redes sociales](https://drive.google.com/file/d/1EYBiwuQ_v_zfUAF7p_OtSXG0Fi5BGFzv/view?usp=sharing)
 - [Cambiar configuración: general](https://drive.google.com/file/d/1ty9XCKj_BBavE01sLhmeEYNBsltUSZ_1/view?usp=sharing)
-- [Cambiar configuración: navegador](https://drive.google.com/file/d/1cT1wtLDve0YWhIDgc6-EjFhYrrQ-5i0N/view?usp=sharing)
 
 
 
