@@ -16,4 +16,4 @@ __________
 - [Configuración: Cambiar configuración inicial](https://github.com/jeysonvr/ghost/wiki/Configuración:-Cambiar-configuración-inicial)
 - [Configuración: Modificar diseño](https://github.com/jeysonvr/ghost/wiki/Configuración:-Modificar-diseño)
 - [Configuración: Modo nocturno](https://github.com/jeysonvr/ghost/wiki/Configuración:-Modo-nocturno)
-- [Previsualización de la página](https://github.com/jeysonvr/ghost/wiki/Configuración:-Previsualización-de-la-página)
+- [Previsualización de la página](https://github.com/jeysonvr/ghost/wiki/Previsualizaci%C3%B3n-de-la-p%C3%A1gina)
