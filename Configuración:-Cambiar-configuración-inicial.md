@@ -10,4 +10,12 @@ Se encuentra en [http://localhost:2368/ghost/#/settings/general](http://localhos
 
 <img width="1319" alt="Screen Shot 2022-04-03 at 10 41 38 AM" src="https://user-images.githubusercontent.com/16799843/161435996-c019f9ac-ae4e-4a20-9cae-95fc3965cd79.png">
 
+___
+Escenarios de prueba:
+- [Cambiar configuración: post](https://drive.google.com/file/d/1up4ATxIBAKhw-S-TWoMm1dJ2Tr3RAQdT/view?usp=sharing)
+- [Cambiar configuración: redes sociales](https://drive.google.com/file/d/1EYBiwuQ_v_zfUAF7p_OtSXG0Fi5BGFzv/view?usp=sharing)
+- [Cambiar configuración: general](https://drive.google.com/file/d/1ty9XCKj_BBavE01sLhmeEYNBsltUSZ_1/view?usp=sharing)
+- [Cambiar configuración: navegador](https://drive.google.com/file/d/1cT1wtLDve0YWhIDgc6-EjFhYrrQ-5i0N/view?usp=sharing)
+
+
 
