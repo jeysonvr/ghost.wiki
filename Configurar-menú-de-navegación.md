@@ -9,3 +9,8 @@ Se encuentra en [http://localhost:2368/ghost/#/settings/navigation](http://local
 
 <img width="1293" alt="Screen Shot 2022-04-03 at 10 29 32 AM" src="https://user-images.githubusercontent.com/16799843/161435427-793cf977-3ff3-4b11-a83e-7c19fc0e038e.png">
 
+___
+Escenarios de prueba:
+- [Menú: menú secundario](https://drive.google.com/file/d/1e_2yJyO5x6xAHokpJn83q06GykQ2vqc4/view?usp=sharing)
+- [Menú: link correcto](https://drive.google.com/file/d/14PmSmlZkRJHA4IuKYL6r08AVVHYvjqo_/view?usp=sharing)
+- [Menú: link no existente](https://drive.google.com/file/d/1PBwDKcz49XfzaOQLjQmRQBa3KK3g7jHk/view?usp=sharing)
