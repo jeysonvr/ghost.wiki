@@ -1,0 +1,1 @@
+Configuración: Cambiar configuración inicial
