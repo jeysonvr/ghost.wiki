@@ -9,3 +9,9 @@ Se encuentra en [http://localhost:2368/ghost/#/settings/design](http://localhost
 
 <img width="2534" alt="Screen Shot 2022-04-03 at 10 45 06 AM" src="https://user-images.githubusercontent.com/16799843/161436120-d37263f2-d7ff-4c3d-98d5-588f24d3e1b7.png">
 
+___
+Escenarios de prueba:
+- [Configuración diseño](https://drive.google.com/file/d/1jKj4CkB-ainGPcbsRIdEQNN8auqeg6xl/view?usp=sharing)
+- [Configuración diseño: guardar](https://drive.google.com/file/d/1MwCKNGZ6Qzvxr7Nq_fbvJSwXGtCYlwk4/view?usp=sharing)
+- [Configuración diseño: diferente navegador](https://drive.google.com/file/d/1cT1wtLDve0YWhIDgc6-EjFhYrrQ-5i0N/view?usp=sharing)
+
